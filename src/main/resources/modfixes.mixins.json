@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.modable.modfixes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CrafterMixin",
+    "CraftingResultSlotMixin",
+    "DamageMixin",
+    "EnderPearlMixin",
+    "ExplosiveBlockMixin",
+    "FallDamageMixin",
+    "LivingEntityAccessor",
+    "PlayerNameMixin",
+    "ScreenHandlerMixin",
+    "SelfBlastMixin",
+    "SlotLockMixin",
+    "SmithingMixin",
+    "TntCartMixin"
+  ],
+  "client": [
+    "FlashMixin",
+    "BossBarHudAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

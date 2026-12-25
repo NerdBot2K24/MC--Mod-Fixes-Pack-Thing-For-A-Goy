@@ -1,0 +1,12 @@
+{
+  "item.modfixes.tier_1_trader": "Tier 1 Trader",
+  "item.modfixes.tier_2_trader": "Tier 2 Trader",
+  "item.modfixes.death_antidote": "Death Antidote",
+  "item.modfixes.revive_beacon": "Revive Beacon",
+  "item.modfixes.kill_streak_fixer": "Kill Streak Fixer",
+  "key.modfixes.ability": "Activate Ability",
+  "key.modfixes.swap": "Player Swap",
+  "key.modfixes.wither": "Wither Crit",
+  "death.attack.modfixes.blast": "%1$s was blown up",
+  "death.attack.modfixes.blast.player": "%1$s was blown up by %2$s"
+}
