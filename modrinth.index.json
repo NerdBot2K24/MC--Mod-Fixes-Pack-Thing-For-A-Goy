@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "1.3.0",
+  "name": "Mod Fixes",
+  "summary": "Made with Modable (modable.dev)",
+  "files": [
+    {
+      "path": "mods/fabric-api-0.141.7+1.21.11.jar",
+      "hashes": {
+        "sha1": "e5805026aba354802b6117cc69ec483650909a73",
+        "sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar"
+      ],
+      "fileSize": 2426111
+    }
+  ],
+  "dependencies": {
+    "minecraft": "1.21.11",
+    "fabric-loader": "0.20.1"
+  }
+}
